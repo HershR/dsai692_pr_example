@@ -9,12 +9,12 @@ python toolbox.py shout hello world
 
 ## Tools
 
-| Tool | What it does | Author |
-| --- | --- | --- |
-| shout | upper-cases the text and adds `!` | dianewoodbridge |
-| reverse | reverses the text |  |
-| wordcount | counts the words |  |
-| initials | returns the initials | |
+| Tool      | What it does                      | Author          |
+| --------- | --------------------------------- | --------------- |
+| shout     | upper-cases the text and adds `!` | dianewoodbridge |
+| reverse   | reverses the text                 | Hersh           |
+| wordcount | counts the words                  |                 |
+| initials  | returns the initials              |                 |
 
 ## How to contribute
 
